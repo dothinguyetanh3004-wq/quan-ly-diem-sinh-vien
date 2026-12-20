@@ -93,4 +93,4 @@ plt.close(fig)
 
 st.markdown("---")
 st.caption("Người thực hiện: Đỗ Thị Nguyệt Ánh")
-st.caption("MSSV: ")
+st.caption("MSSV: 051308003206 ")
