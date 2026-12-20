@@ -92,5 +92,5 @@ st.pyplot(fig)
 plt.close(fig)
 
 st.markdown("---")
-st.caption("Người thực hiện: ĐIỀN HỌ VÀ TÊN CỦA BẠN")
-st.caption("MSSV: ĐIỀN MÃ SỐ SINH VIÊN CỦA BẠN")
+st.caption("Người thực hiện: Đỗ Thị Nguyệt Ánh")
+st.caption("MSSV: ")
